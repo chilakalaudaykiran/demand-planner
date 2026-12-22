@@ -1,0 +1,25 @@
+sku,category,list_price,lead_time_weeks,on_hand,inbound_units,inbound_week
+DEC-100,Deck Boxes,127.28,4,18366,2062,5
+DEC-101,Deck Boxes,175.44,6,5700,1104,8
+DEC-102,Deck Boxes,130.52,8,6905,1601,6
+DEC-103,Deck Boxes,182.93,4,2790,694,4
+OUT-100,Outdoor Furniture,188.82,4,2242,443,6
+OUT-101,Outdoor Furniture,355.97,6,424,823,8
+OUT-102,Outdoor Furniture,231.87,10,1214,290,3
+OUT-103,Outdoor Furniture,130.68,8,8608,1058,7
+SHE-100,Sheds,448.17,6,1770,338,3
+SHE-101,Sheds,1011.97,10,222,371,8
+SHE-102,Sheds,808.07,8,1357,182,8
+SHE-103,Sheds,1123.45,10,1469,366,7
+PLA-100,Planters,21.21,10,5338,1591,3
+PLA-101,Planters,44.65,6,10032,590,4
+PLA-102,Planters,67.2,4,3114,1370,8
+PLA-103,Planters,36.76,8,4622,1175,5
+GAR-100,Garage Shelving,156.76,10,2677,445,5
+GAR-101,Garage Shelving,128.25,6,11941,1731,6
+GAR-102,Garage Shelving,71.93,4,2262,509,8
+GAR-103,Garage Shelving,162.35,6,4772,1026,3
+STO-100,Storage Cabinets,153.29,6,3988,635,9
+STO-101,Storage Cabinets,197.53,6,249,426,7
+STO-102,Storage Cabinets,263.7,8,2189,340,4
+STO-103,Storage Cabinets,172.09,8,1465,383,2

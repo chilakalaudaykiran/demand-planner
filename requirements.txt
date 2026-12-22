@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.26
+lightgbm>=4.0
+streamlit>=1.35
+plotly>=5.20
+scikit-learn
+anthropic>=0.40   # optional: only for LLM answers in "Ask the planner"
